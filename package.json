@@ -1,0 +1,13 @@
+{
+  "name": "gastown-playground",
+  "version": "1.0.0",
+  "description": "Simple task manager for Gastown experiments",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "keywords": ["gastown", "playground"],
+  "author": "",
+  "license": "MIT"
+}
